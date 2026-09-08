@@ -3,11 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Germán Moreno - Abogado</title>
-  <meta name="description" content="Estudio jurídico de Germán Moreno. Derecho civil, penal, administrativo, laboral, familia, constitucional y electoral. Atención profesional y confiable.">
 
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
+  <title>Germán Moreno - Abogado</title>
+
+  <meta
+    name="description"
+    content="Estudio jurídico de Germán Moreno. Derecho civil, penal, administrativo, laboral, familia, constitucional y electoral. Atención profesional y confiable."
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
 
   <style>
     :root{
@@ -21,8 +33,15 @@
       --shadow:0 0 0 1px var(--line), 0 10px 28px rgba(0,0,0,.65);
     }
 
-    *{box-sizing:border-box}
-    html,body{height:100%}
+    *{
+      box-sizing:border-box;
+    }
+
+    html,
+    body{
+      height:100%;
+    }
+
     body{
       margin:0;
       font-family:'Source Sans 3', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
@@ -44,9 +63,11 @@
         var(--bg);
       overflow:hidden;
     }
+
     header::after{
       content:"";
-      position:absolute; inset:0;
+      position:absolute;
+      inset:0;
       background:
         radial-gradient(620px 260px at 52% 30%, rgba(255,223,170,.04), transparent 60%),
         radial-gradient(420px 220px at 38% 42%, rgba(120,80,20,.05), transparent 60%);
@@ -62,6 +83,7 @@
       position:relative;
       z-index:2;
     }
+
     header h1::after{
       content:"";
       display:block;
@@ -94,29 +116,49 @@
       color:var(--muted);
     }
 
-    /* NAV */
+    /* NAVEGACIÓN */
     nav{
-      position:sticky; top:0; z-index:10;
+      position:sticky;
+      top:0;
+      z-index:10;
       backdrop-filter:saturate(130%) blur(6px);
       background:rgba(0,0,0,.82);
       border-bottom:1px solid var(--line);
-      display:flex; justify-content:center; gap:36px;
+
+      display:grid;
+      grid-template-columns:repeat(3, minmax(0, 1fr));
+      align-items:start;
+      gap:12px;
       padding:13px 16px;
     }
+
     nav a{
       color:var(--gold);
       text-decoration:none;
       font-weight:600;
       letter-spacing:.06em;
       font-size:1.02rem;
+      line-height:1.4;
       position:relative;
+      text-align:center;
+      justify-self:center;
+      max-width:100%;
     }
+
     nav a::after{
-      content:""; position:absolute; left:0; bottom:-5px;
-      width:0; height:1px; background:var(--gold);
+      content:"";
+      position:absolute;
+      left:0;
+      bottom:-5px;
+      width:0;
+      height:1px;
+      background:var(--gold);
       transition:width .2s ease;
     }
-    nav a:hover::after{ width:100% }
+
+    nav a:hover::after{
+      width:100%;
+    }
 
     /* SECCIONES */
     section{
@@ -133,6 +175,7 @@
       box-shadow:var(--shadow);
       padding:28px;
     }
+
     .card::before{
       content:"";
       position:absolute;
@@ -148,37 +191,41 @@
     h3{
       font-family:"Source Serif 4", Georgia, "Times New Roman", serif;
       font-weight:700;
-      font-size:clamp(1.6rem,2.4vw,2.05rem);
+      font-size:clamp(1.6rem, 2.4vw, 2.05rem);
       color:var(--gold);
       margin:0 0 18px;
       padding-bottom:10px;
       border-bottom:1px solid var(--line);
     }
 
-    /* Formación Académica */
+    /* FORMACIÓN ACADÉMICA */
     #formacion ul{
       list-style:none;
       padding-left:0;
       margin:14px 0 0;
     }
+
     #formacion li{
       margin-bottom:20px;
       line-height:1.8;
       font-size:1.02rem;
     }
+
     #formacion li:last-child{
       margin-bottom:0;
     }
 
-    /* sublista prolija para los posgrados */
+    /* SUBLISTA DE POSGRADOS */
     #formacion .sub-posgrado{
       list-style:none;
       padding-left:0;
       margin:10px 0 0;
     }
+
     #formacion .sub-posgrado li{
       margin-bottom:12px;
     }
+
     #formacion .sub-posgrado li:last-child{
       margin-bottom:0;
     }
@@ -193,8 +240,13 @@
       padding:13px 24px;
       border-radius:999px;
       font-size:1rem;
-      transition:background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+      transition:
+        background .2s ease,
+        color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
     }
+
     .cv-link:hover{
       background:var(--gold);
       color:#000;
@@ -202,7 +254,7 @@
       box-shadow:0 10px 24px rgba(212,175,55,.18);
     }
 
-    /* ÁREAS DE PRÁCTICA – ACORDEÓN */
+    /* ÁREAS DE INTERÉS – ACORDEÓN */
     .areas{
       list-style:none;
       padding-left:0;
@@ -217,12 +269,21 @@
       border-radius:14px;
       border:1px solid var(--line);
       background:rgba(10,10,10,0.96);
-      transition:background .2s ease, border-color .2s ease, transform .15s ease, box-shadow .2s ease;
+      transition:
+        background .2s ease,
+        border-color .2s ease,
+        transform .15s ease,
+        box-shadow .2s ease;
     }
 
     .area-item.open{
       border-color:var(--gold);
-      background:radial-gradient(circle at top, rgba(212,175,55,0.11), rgba(10,10,10,0.98));
+      background:
+        radial-gradient(
+          circle at top,
+          rgba(212,175,55,0.11),
+          rgba(10,10,10,0.98)
+        );
       box-shadow:0 10px 24px rgba(0,0,0,0.55);
       transform:translateY(-1px);
     }
@@ -281,11 +342,14 @@
     }
 
     @media (min-width:700px){
-      .areas{ grid-template-columns:1fr 1fr; }
+      .areas{
+        grid-template-columns:1fr 1fr;
+      }
     }
 
     /* FORMULARIO */
-    form input, form textarea{
+    form input,
+    form textarea{
       width:100%;
       background:#0a0a0a;
       color:var(--text);
@@ -296,15 +360,23 @@
       font-size:1rem;
       transition:border-color .2s ease, box-shadow .2s ease;
     }
-    form input::placeholder, form textarea::placeholder{ color:#7c7c7c; }
-    form input:focus, form textarea:focus{
+
+    form input::placeholder,
+    form textarea::placeholder{
+      color:#7c7c7c;
+    }
+
+    form input:focus,
+    form textarea:focus{
       outline:none;
       border-color:var(--gold);
       box-shadow:0 0 0 3px rgba(212,175,55,.18);
     }
+
     form textarea{
       line-height:1.7;
     }
+
     form button{
       background:transparent;
       color:var(--gold);
@@ -315,8 +387,13 @@
       cursor:pointer;
       border-radius:999px;
       font-size:1rem;
-      transition:background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+      transition:
+        background .2s ease,
+        color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
     }
+
     form button:hover{
       background:var(--gold);
       color:#000;
@@ -332,9 +409,9 @@
       border-top:none;
       background:var(--bg);
     }
-
   </style>
 </head>
+
 <body>
 
   <header>
@@ -345,12 +422,13 @@
 
   <nav>
     <a href="#formacion">Formación Académica</a>
-    <a href="#areas">Interes Academico Juridico</a>
+    <a href="#areas">Interés Académico Jurídico</a>
     <a href="#contacto">Contacto</a>
   </nav>
 
   <section id="formacion" class="card">
     <h3>Formación Académica</h3>
+
     <ul>
       <li>
         <strong>Título de Grado:</strong><br>
@@ -359,15 +437,18 @@
 
       <li>
         <strong>Estudios de Posgrado:</strong>
+
         <ul class="sub-posgrado">
           <li>
             • <strong>TÍTULO:</strong> Maestría en Justicia Constitucional y Derechos Humanos.<br>
-            Institución: Universidad de Bolonia, Italia.<br>
+            Institución: Universidad de Bolonia, Italia.
           </li>
+
           <li>
             • <strong>TÍTULO:</strong> Especialista en Comunicación Política.<br>
-            Institución: Asociación Española de Escuela de Negocios. Granada, España.<br>
+            Institución: Asociación Española de Escuela de Negocios. Granada, España.
           </li>
+
           <li>
             • <strong>TÍTULO:</strong> Cursos de Especialización en Derecho: Crimen Organizado, Corrupción y Terrorismo.<br>
             Institución: Universidad de Salamanca, España.
@@ -382,21 +463,31 @@
         • DIPLOMADO “Práctica Profesional y Judicial” — UNNE.
       </li>
     </ul>
-    <a href="cv.pdf" target="_blank" class="cv-link" rel="noopener">📄 VER CV COMPLETO</a>
+
+    <a
+      href="cv.pdf"
+      target="_blank"
+      class="cv-link"
+      rel="noopener"
+    >
+      📄 VER CV COMPLETO
+    </a>
   </section>
 
   <section id="areas" class="card">
-    <h3>Interes Academico Juridico</h3>
+    <h3>Interés Académico Jurídico</h3>
+
     <ul class="areas">
       <li class="area-item">
         <button class="area-toggle" type="button">
           Derecho Civil
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
+
         <div class="area-content">
           <p>
             Daños y perjuicios, contratos, accidentes de tránsito, reclamos por incumplimientos,
-            cobros, responsabilidad civil.
+            cobros y responsabilidad civil.
           </p>
         </div>
       </li>
@@ -406,10 +497,11 @@
           Derecho Penal
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
+
         <div class="area-content">
           <p>
-            Defensa técnica en causas complejas y delitos graves: analisis integral del caso, planificacion estrategica, control de legalidad y proteccion estricta de garantias.  
-            
+            Defensa técnica en causas complejas y delitos graves: análisis integral del caso,
+            planificación estratégica, control de legalidad y protección estricta de garantías.
           </p>
         </div>
       </li>
@@ -419,10 +511,11 @@
           Derecho Administrativo
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
+
         <div class="area-content">
           <p>
-            Asesoramiento en procedimientos y expedientes administrativos, contrataciones, sumarios, resolución de conflictos dentro de la
-            administración pública.
+            Asesoramiento en procedimientos y expedientes administrativos, contrataciones,
+            sumarios y resolución de conflictos dentro de la administración pública.
           </p>
         </div>
       </li>
@@ -432,10 +525,12 @@
           Derecho Laboral
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
+
         <div class="area-content">
           <p>
-            Despidos injustificados, indemnizaciones, diferencias salariales, horas extras, compensatorios, accidentes, enfermedades laborales,
-            registración deficiente y otros reclamos derivados de la relación de trabajo.
+            Despidos injustificados, indemnizaciones, diferencias salariales, horas extras,
+            compensatorios, accidentes, enfermedades laborales, registración deficiente y
+            otros reclamos derivados de la relación de trabajo.
           </p>
         </div>
       </li>
@@ -445,6 +540,7 @@
           Derecho de Familia
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
+
         <div class="area-content">
           <p>
             Alimentos, cuidado y régimen de comunicación, divorcios, uniones convivenciales,
@@ -458,10 +554,12 @@
           Derecho Constitucional y Político
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
+
         <div class="area-content">
           <p>
-            Derechos fundamentales de raigambre constitucional y convencional, cuestiones institucionales, estrategia de comunicacion,
-            el discurso público, gestion de la comunicacion en crisis poltiicas y en social media.
+            Derechos fundamentales de raigambre constitucional y convencional, cuestiones
+            institucionales, estrategia de comunicación, discurso público, gestión de la
+            comunicación en crisis políticas y en redes sociales.
           </p>
         </div>
       </li>
@@ -471,11 +569,11 @@
           Derecho Electoral
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
+
         <div class="area-content">
           <p>
-            Comicios, régimen de partidos y
-            alianzas, presentación de listas, cumplimiento de plazos y requisitos formales,
-            campañas, tanto en el ámbito provincial como nacional.
+            Comicios, régimen de partidos y alianzas, presentación de listas, cumplimiento
+            de plazos y requisitos formales, campañas, tanto en el ámbito provincial como nacional.
           </p>
         </div>
       </li>
@@ -484,42 +582,86 @@
 
   <section id="contacto" class="card">
     <h3>Contacto</h3>
+
     <form id="contact-form" aria-label="Formulario de contacto">
-      <input type="text" name="from_name" placeholder="Tu nombre" required />
-      <input type="email" name="reply_to" placeholder="Tu correo electrónico" required />
-      <textarea name="message" rows="5" placeholder="Tu mensaje" required></textarea>
+      <input
+        type="text"
+        name="from_name"
+        placeholder="Tu nombre"
+        required
+      >
+
+      <input
+        type="email"
+        name="reply_to"
+        placeholder="Tu correo electrónico"
+        required
+      >
+
+      <textarea
+        name="message"
+        rows="5"
+        placeholder="Tu mensaje"
+        required
+      ></textarea>
+
       <button type="submit">Enviar</button>
     </form>
-    <p id="form-status" role="status" aria-live="polite" style="margin-top:10px;color:var(--muted);"></p>
+
+    <p
+      id="form-status"
+      role="status"
+      aria-live="polite"
+      style="margin-top:10px;color:var(--muted);"
+    ></p>
   </section>
 
   <footer></footer>
 
   <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script>
+
   <script>
     emailjs.init("l6w4TwHPPnmV4du7-");
+
     const form = document.getElementById("contact-form");
     const statusEl = document.getElementById("form-status");
+
     form.addEventListener("submit", function(event) {
       event.preventDefault();
+
       statusEl.textContent = "Enviando…";
-      emailjs.sendForm("service_fn9wak8", "template_upsfgkg", "#contact-form")
-        .then(function() {
-          statusEl.textContent = "✅ Mensaje enviado con éxito. Nos contactaremos pronto.";
-          form.reset();
-        }, function(error) {
-          statusEl.textContent = "❌ Error al enviar. Contacto directo: Estudiogermanmoreno@gmail.com.";
-          console.error("Error:", error);
-        });
+
+      emailjs
+        .sendForm(
+          "service_fn9wak8",
+          "template_upsfgkg",
+          "#contact-form"
+        )
+        .then(
+          function() {
+            statusEl.textContent =
+              "✅ Mensaje enviado con éxito. Nos contactaremos pronto.";
+
+            form.reset();
+          },
+          function(error) {
+            statusEl.textContent =
+              "❌ Error al enviar. Contacto directo: Estudiogermanmoreno@gmail.com.";
+
+            console.error("Error:", error);
+          }
+        );
     });
 
-    // JS para el acordeón de Áreas de Práctica
-    document.querySelectorAll('.area-toggle').forEach(function(button){
-      button.addEventListener('click', function(){
-        const item = button.closest('.area-item');
-        item.classList.toggle('open');
+    // Funcionamiento del acordeón
+    document
+      .querySelectorAll(".area-toggle")
+      .forEach(function(button) {
+        button.addEventListener("click", function() {
+          const item = button.closest(".area-item");
+          item.classList.toggle("open");
+        });
       });
-    });
   </script>
 
 </body>
