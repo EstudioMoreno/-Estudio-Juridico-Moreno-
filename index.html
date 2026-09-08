@@ -3,23 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
   <title>Germán Moreno - Abogado</title>
+  <meta name="description" content="Estudio jurídico de Germán Moreno. Derecho civil, penal, administrativo, laboral, familia, constitucional y electoral. Atención profesional y confiable.">
 
-  <meta
-    name="description"
-    content="Estudio jurídico de Germán Moreno. Derecho civil, penal, administrativo, laboral, familia, constitucional y electoral. Atención profesional y confiable."
-  >
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"
-    rel="stylesheet"
-  >
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
 
   <style>
     :root{
@@ -33,14 +21,8 @@
       --shadow:0 0 0 1px var(--line), 0 10px 28px rgba(0,0,0,.65);
     }
 
-    *{
-      box-sizing:border-box;
-    }
-
-    html,
-    body{
-      height:100%;
-    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
 
     body{
       margin:0;
@@ -52,7 +34,7 @@
       font-size:17px;
     }
 
-    /* HEADER */
+    /* PORTADA */
     header{
       position:relative;
       text-align:center;
@@ -116,6 +98,13 @@
       color:var(--muted);
     }
 
+    /* PORTADA MÁS COMPACTA EN CELULARES */
+    @media (max-width:699px){
+      header{
+        padding:88px 20px 66px;
+      }
+    }
+
     /* NAVEGACIÓN */
     nav{
       position:sticky;
@@ -124,7 +113,6 @@
       backdrop-filter:saturate(130%) blur(6px);
       background:rgba(0,0,0,.82);
       border-bottom:1px solid var(--line);
-
       display:grid;
       grid-template-columns:repeat(3, minmax(0, 1fr));
       align-items:start;
@@ -156,9 +144,7 @@
       transition:width .2s ease;
     }
 
-    nav a:hover::after{
-      width:100%;
-    }
+    nav a:hover::after{width:100%}
 
     /* SECCIONES */
     section{
@@ -211,24 +197,16 @@
       font-size:1.02rem;
     }
 
-    #formacion li:last-child{
-      margin-bottom:0;
-    }
+    #formacion li:last-child{margin-bottom:0}
 
-    /* SUBLISTA DE POSGRADOS */
     #formacion .sub-posgrado{
       list-style:none;
       padding-left:0;
       margin:10px 0 0;
     }
 
-    #formacion .sub-posgrado li{
-      margin-bottom:12px;
-    }
-
-    #formacion .sub-posgrado li:last-child{
-      margin-bottom:0;
-    }
+    #formacion .sub-posgrado li{margin-bottom:12px}
+    #formacion .sub-posgrado li:last-child{margin-bottom:0}
 
     .cv-link{
       display:inline-block;
@@ -240,11 +218,7 @@
       padding:13px 24px;
       border-radius:999px;
       font-size:1rem;
-      transition:
-        background .2s ease,
-        color .2s ease,
-        transform .2s ease,
-        box-shadow .2s ease;
+      transition:background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
     }
 
     .cv-link:hover{
@@ -269,21 +243,12 @@
       border-radius:14px;
       border:1px solid var(--line);
       background:rgba(10,10,10,0.96);
-      transition:
-        background .2s ease,
-        border-color .2s ease,
-        transform .15s ease,
-        box-shadow .2s ease;
+      transition:background .2s ease, border-color .2s ease, transform .15s ease, box-shadow .2s ease;
     }
 
     .area-item.open{
       border-color:var(--gold);
-      background:
-        radial-gradient(
-          circle at top,
-          rgba(212,175,55,0.11),
-          rgba(10,10,10,0.98)
-        );
+      background:radial-gradient(circle at top, rgba(212,175,55,0.11), rgba(10,10,10,0.98));
       box-shadow:0 10px 24px rgba(0,0,0,0.55);
       transform:translateY(-1px);
     }
@@ -304,9 +269,7 @@
       justify-content:space-between;
     }
 
-    .area-toggle:hover{
-      color:var(--gold);
-    }
+    .area-toggle:hover{color:var(--gold)}
 
     .area-toggle:focus-visible{
       outline:2px solid var(--gold);
@@ -333,23 +296,20 @@
       margin:8px 0 2px;
     }
 
-    .area-item.open .area-content{
-      max-height:260px;
+    /* CENTRADO ÚNICAMENTE DEL CONTENIDO DE LAS VIÑETAS */
+    #areas .area-content p{
+      text-align:center;
     }
 
-    .area-item.open .area-arrow{
-      transform:rotate(180deg);
-    }
+    .area-item.open .area-content{max-height:260px}
+    .area-item.open .area-arrow{transform:rotate(180deg)}
 
     @media (min-width:700px){
-      .areas{
-        grid-template-columns:1fr 1fr;
-      }
+      .areas{grid-template-columns:1fr 1fr}
     }
 
     /* FORMULARIO */
-    form input,
-    form textarea{
+    form input, form textarea{
       width:100%;
       background:#0a0a0a;
       color:var(--text);
@@ -361,21 +321,17 @@
       transition:border-color .2s ease, box-shadow .2s ease;
     }
 
-    form input::placeholder,
-    form textarea::placeholder{
+    form input::placeholder, form textarea::placeholder{
       color:#7c7c7c;
     }
 
-    form input:focus,
-    form textarea:focus{
+    form input:focus, form textarea:focus{
       outline:none;
       border-color:var(--gold);
       box-shadow:0 0 0 3px rgba(212,175,55,.18);
     }
 
-    form textarea{
-      line-height:1.7;
-    }
+    form textarea{line-height:1.7}
 
     form button{
       background:transparent;
@@ -387,11 +343,7 @@
       cursor:pointer;
       border-radius:999px;
       font-size:1rem;
-      transition:
-        background .2s ease,
-        color .2s ease,
-        transform .2s ease,
-        box-shadow .2s ease;
+      transition:background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
     }
 
     form button:hover{
@@ -413,7 +365,6 @@
 </head>
 
 <body>
-
   <header>
     <h1>Germán Moreno</h1>
     <h2>ABOGADO</h2>
@@ -421,14 +372,13 @@
   </header>
 
   <nav>
-    <a href="#formacion">Formación Académica</a>
-    <a href="#areas">Interés Académico Jurídico</a>
+    <a href="#formacion">Formación</a>
+    <a href="#areas">Interés académico</a>
     <a href="#contacto">Contacto</a>
   </nav>
 
   <section id="formacion" class="card">
     <h3>Formación Académica</h3>
-
     <ul>
       <li>
         <strong>Título de Grado:</strong><br>
@@ -437,18 +387,15 @@
 
       <li>
         <strong>Estudios de Posgrado:</strong>
-
         <ul class="sub-posgrado">
           <li>
             • <strong>TÍTULO:</strong> Maestría en Justicia Constitucional y Derechos Humanos.<br>
             Institución: Universidad de Bolonia, Italia.
           </li>
-
           <li>
             • <strong>TÍTULO:</strong> Especialista en Comunicación Política.<br>
             Institución: Asociación Española de Escuela de Negocios. Granada, España.
           </li>
-
           <li>
             • <strong>TÍTULO:</strong> Cursos de Especialización en Derecho: Crimen Organizado, Corrupción y Terrorismo.<br>
             Institución: Universidad de Salamanca, España.
@@ -464,26 +411,19 @@
       </li>
     </ul>
 
-    <a
-      href="cv.pdf"
-      target="_blank"
-      class="cv-link"
-      rel="noopener"
-    >
+    <a href="cv.pdf" target="_blank" class="cv-link" rel="noopener">
       📄 VER CV COMPLETO
     </a>
   </section>
 
   <section id="areas" class="card">
     <h3>Interés Académico Jurídico</h3>
-
     <ul class="areas">
       <li class="area-item">
         <button class="area-toggle" type="button">
           Derecho Civil
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
-
         <div class="area-content">
           <p>
             Daños y perjuicios, contratos, accidentes de tránsito, reclamos por incumplimientos,
@@ -497,7 +437,6 @@
           Derecho Penal
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
-
         <div class="area-content">
           <p>
             Defensa técnica en causas complejas y delitos graves: análisis integral del caso,
@@ -511,7 +450,6 @@
           Derecho Administrativo
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
-
         <div class="area-content">
           <p>
             Asesoramiento en procedimientos y expedientes administrativos, contrataciones,
@@ -525,7 +463,6 @@
           Derecho Laboral
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
-
         <div class="area-content">
           <p>
             Despidos injustificados, indemnizaciones, diferencias salariales, horas extras,
@@ -540,7 +477,6 @@
           Derecho de Familia
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
-
         <div class="area-content">
           <p>
             Alimentos, cuidado y régimen de comunicación, divorcios, uniones convivenciales,
@@ -554,7 +490,6 @@
           Derecho Constitucional y Político
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
-
         <div class="area-content">
           <p>
             Derechos fundamentales de raigambre constitucional y convencional, cuestiones
@@ -569,7 +504,6 @@
           Derecho Electoral
           <span class="area-arrow" aria-hidden="true">▾</span>
         </button>
-
         <div class="area-content">
           <p>
             Comicios, régimen de partidos y alianzas, presentación de listas, cumplimiento
@@ -582,44 +516,18 @@
 
   <section id="contacto" class="card">
     <h3>Contacto</h3>
-
     <form id="contact-form" aria-label="Formulario de contacto">
-      <input
-        type="text"
-        name="from_name"
-        placeholder="Tu nombre"
-        required
-      >
-
-      <input
-        type="email"
-        name="reply_to"
-        placeholder="Tu correo electrónico"
-        required
-      >
-
-      <textarea
-        name="message"
-        rows="5"
-        placeholder="Tu mensaje"
-        required
-      ></textarea>
-
+      <input type="text" name="from_name" placeholder="Tu nombre" required>
+      <input type="email" name="reply_to" placeholder="Tu correo electrónico" required>
+      <textarea name="message" rows="5" placeholder="Tu mensaje" required></textarea>
       <button type="submit">Enviar</button>
     </form>
-
-    <p
-      id="form-status"
-      role="status"
-      aria-live="polite"
-      style="margin-top:10px;color:var(--muted);"
-    ></p>
+    <p id="form-status" role="status" aria-live="polite" style="margin-top:10px;color:var(--muted);"></p>
   </section>
 
   <footer></footer>
 
   <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script>
-
   <script>
     emailjs.init("l6w4TwHPPnmV4du7-");
 
@@ -628,41 +536,29 @@
 
     form.addEventListener("submit", function(event) {
       event.preventDefault();
-
       statusEl.textContent = "Enviando…";
 
       emailjs
-        .sendForm(
-          "service_fn9wak8",
-          "template_upsfgkg",
-          "#contact-form"
-        )
+        .sendForm("service_fn9wak8", "template_upsfgkg", "#contact-form")
         .then(
           function() {
-            statusEl.textContent =
-              "✅ Mensaje enviado con éxito. Nos contactaremos pronto.";
-
+            statusEl.textContent = "✅ Mensaje enviado con éxito. Nos contactaremos pronto.";
             form.reset();
           },
           function(error) {
-            statusEl.textContent =
-              "❌ Error al enviar. Contacto directo: Estudiogermanmoreno@gmail.com.";
-
+            statusEl.textContent = "❌ Error al enviar. Contacto directo: Estudiogermanmoreno@gmail.com.";
             console.error("Error:", error);
           }
         );
     });
 
     // Funcionamiento del acordeón
-    document
-      .querySelectorAll(".area-toggle")
-      .forEach(function(button) {
-        button.addEventListener("click", function() {
-          const item = button.closest(".area-item");
-          item.classList.toggle("open");
-        });
+    document.querySelectorAll(".area-toggle").forEach(function(button) {
+      button.addEventListener("click", function() {
+        const item = button.closest(".area-item");
+        item.classList.toggle("open");
       });
+    });
   </script>
-
 </body>
 </html>
