@@ -8,7 +8,7 @@
 
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
 
   <style>
     :root{
@@ -58,13 +58,54 @@
     }
 
     header h1{
-      font-family:"Cormorant Garamond", Georgia, "Times New Roman", serif;
-      font-weight:400;
-      font-size:clamp(3rem, 7.4vw, 4.9rem);
-      color:#fff;
+      font-family:"Bodoni Moda", Didot, "Times New Roman", serif;
+      font-weight:700;
+      font-optical-sizing:auto;
+      font-size:clamp(2rem, 9.5vw, 4.9rem);
+      line-height:1.2;
+      letter-spacing:-.015em;
+      color:#e8cd92;
       margin:0 0 10px;
       position:relative;
       z-index:2;
+    }
+
+    /* NOMBRE EN NEGRITA CON ACABADO DORADO */
+    header .name-text{
+      display:inline-block;
+      max-width:100%;
+      padding:.08em .04em .12em;
+      color:#e8cd92;
+      -webkit-text-stroke:.3px rgba(57,38,12,.7);
+      text-shadow:0 2px 4px rgba(0,0,0,.65);
+    }
+
+    @supports ((-webkit-background-clip:text) or (background-clip:text)){
+      header .name-text{
+        background:linear-gradient(
+          180deg,
+          #fff1cf 0%,
+          #e8cd92 48%,
+          #b58d48 100%
+        );
+        -webkit-background-clip:text;
+        background-clip:text;
+        -webkit-text-fill-color:transparent;
+        color:transparent;
+        text-shadow:none;
+        filter:drop-shadow(0 2px 2px rgba(0,0,0,.65));
+      }
+    }
+
+    @media (forced-colors:active){
+      header .name-text{
+        background:none;
+        color:CanvasText;
+        -webkit-text-fill-color:CanvasText;
+        -webkit-text-stroke:0;
+        text-shadow:none;
+        filter:none;
+      }
     }
 
     header h1::after{
@@ -367,7 +408,7 @@
 
 <body>
   <header>
-    <h1>Germán Moreno</h1>
+    <h1><span class="name-text">Germán Moreno</span></h1>
     <h2>ABOGADO</h2>
     <p class="header-location">Formosa, Argentina</p>
   </header>
