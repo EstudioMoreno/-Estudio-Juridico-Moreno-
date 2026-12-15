@@ -1,14 +1,30 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Germán Moreno - Abogado</title>
-  <meta name="description" content="Estudio jurídico de Germán Moreno. Derecho civil, penal, administrativo, laboral, familia, constitucional y electoral. Atención profesional y confiable.">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&display=swap" rel="stylesheet">
+  <title>Germán Moreno - Abogado</title>
+
+  <meta
+    name="description"
+    content="Estudio jurídico de Germán Moreno. Derecho civil, penal, administrativo, laboral, familia, constitucional y electoral. Atención profesional y confiable."
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&display=swap"
+    rel="stylesheet"
+  >
 
   <style>
     :root{
@@ -22,12 +38,25 @@
       --shadow:0 0 0 1px var(--line), 0 10px 28px rgba(0,0,0,.65);
     }
 
-    *{box-sizing:border-box}
-    html,body{height:100%}
+    *{
+      box-sizing:border-box;
+    }
+
+    html,
+    body{
+      height:100%;
+    }
 
     body{
       margin:0;
-      font-family:'Source Sans 3', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+      font-family:
+        "Source Sans 3",
+        system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
       background:var(--bg);
       color:var(--text);
       line-height:1.7;
@@ -36,13 +65,18 @@
     }
 
     /* PORTADA */
+
     header{
       position:relative;
       text-align:center;
       padding:132px 20px 100px;
       border-bottom:1px solid var(--line);
       background:
-        radial-gradient(900px 480px at 50% 14%, rgba(212,175,55,0.06), transparent 70%),
+        radial-gradient(
+          900px 480px at 50% 14%,
+          rgba(212,175,55,.06),
+          transparent 70%
+        ),
         var(--bg);
       overflow:hidden;
     }
@@ -52,25 +86,36 @@
       position:absolute;
       inset:0;
       background:
-        radial-gradient(620px 260px at 52% 30%, rgba(255,223,170,.04), transparent 60%),
-        radial-gradient(420px 220px at 38% 42%, rgba(120,80,20,.05), transparent 60%);
+        radial-gradient(
+          620px 260px at 52% 30%,
+          rgba(255,223,170,.04),
+          transparent 60%
+        ),
+        radial-gradient(
+          420px 220px at 38% 42%,
+          rgba(120,80,20,.05),
+          transparent 60%
+        );
       z-index:0;
     }
 
     header h1{
-      font-family:"Bodoni Moda", Didot, "Times New Roman", serif;
+      position:relative;
+      z-index:2;
+      margin:0 0 10px;
+      font-family:
+        "Bodoni Moda",
+        Didot,
+        "Times New Roman",
+        serif;
       font-weight:700;
       font-optical-sizing:auto;
       font-size:clamp(2rem, 9.5vw, 4.9rem);
       line-height:1.2;
       letter-spacing:-.015em;
       color:#e8cd92;
-      margin:0 0 10px;
-      position:relative;
-      z-index:2;
     }
 
-    /* NOMBRE EN NEGRITA CON ACABADO DORADO */
     header .name-text{
       display:inline-block;
       max-width:100%;
@@ -114,33 +159,40 @@
       width:82px;
       height:2px;
       margin:16px auto 0;
-      background:linear-gradient(90deg, var(--gold), rgba(212,175,55,0.25));
+      background:linear-gradient(
+        90deg,
+        var(--gold),
+        rgba(212,175,55,.25)
+      );
       border-radius:999px;
     }
 
     header h2{
-      font-family:"Source Serif 4", Georgia, "Times New Roman", serif;
+      position:relative;
+      z-index:2;
+      margin:24px 0 0;
+      font-family:
+        "Source Serif 4",
+        Georgia,
+        "Times New Roman",
+        serif;
       font-weight:600;
       font-variant:small-caps;
       letter-spacing:.22em;
       font-size:clamp(1.1rem, 2.6vw, 1.35rem);
       color:var(--muted);
-      margin:24px 0 0;
-      position:relative;
-      z-index:2;
     }
 
     .header-location{
       position:relative;
       z-index:2;
       margin-top:8px;
-      font-size:0.95rem;
+      font-size:.95rem;
       letter-spacing:.18em;
       text-transform:uppercase;
       color:var(--muted);
     }
 
-    /* PORTADA MÁS COMPACTA EN CELULARES */
     @media (max-width:699px){
       header{
         padding:88px 20px 66px;
@@ -148,31 +200,32 @@
     }
 
     /* NAVEGACIÓN */
+
     nav{
       position:sticky;
       top:0;
       z-index:10;
-      backdrop-filter:saturate(130%) blur(6px);
-      background:rgba(0,0,0,.82);
-      border-bottom:1px solid var(--line);
       display:grid;
       grid-template-columns:repeat(2, minmax(0, 1fr));
       align-items:start;
       gap:12px;
       padding:13px 16px;
+      backdrop-filter:saturate(130%) blur(6px);
+      background:rgba(0,0,0,.82);
+      border-bottom:1px solid var(--line);
     }
 
     nav a{
+      position:relative;
+      justify-self:center;
+      max-width:100%;
       color:var(--gold);
       text-decoration:none;
+      text-align:center;
       font-weight:600;
       letter-spacing:.06em;
       font-size:1.02rem;
       line-height:1.4;
-      position:relative;
-      text-align:center;
-      justify-self:center;
-      max-width:100%;
     }
 
     nav a::after{
@@ -186,22 +239,39 @@
       transition:width .2s ease;
     }
 
-    nav a:hover::after{width:100%}
+    nav a:hover::after{
+      width:100%;
+    }
 
     /* SECCIONES */
+
     section{
       max-width:1040px;
       margin:72px auto;
       padding:0 20px;
     }
 
+    /* MENOS ESPACIO ENTRE FORMACIÓN Y CONTACTO */
+
+    #formacion{
+      margin-bottom:30px;
+    }
+
+    #contacto{
+      margin-top:30px;
+    }
+
     .card{
       position:relative;
-      background:linear-gradient(180deg, var(--bg-alt), var(--bg));
+      padding:28px;
+      background:linear-gradient(
+        180deg,
+        var(--bg-alt),
+        var(--bg)
+      );
       border:1px solid var(--line);
       border-radius:var(--radius);
       box-shadow:var(--shadow);
-      padding:28px;
     }
 
     .card::before{
@@ -212,25 +282,34 @@
       right:0;
       height:2px;
       border-radius:12px 12px 0 0;
-      background:linear-gradient(90deg, var(--gold), transparent);
+      background:linear-gradient(
+        90deg,
+        var(--gold),
+        transparent
+      );
       opacity:.85;
     }
 
     h3{
-      font-family:"Source Serif 4", Georgia, "Times New Roman", serif;
+      margin:0 0 18px;
+      padding-bottom:10px;
+      font-family:
+        "Source Serif 4",
+        Georgia,
+        "Times New Roman",
+        serif;
       font-weight:700;
       font-size:clamp(1.6rem, 2.4vw, 2.05rem);
       color:var(--gold);
-      margin:0 0 18px;
-      padding-bottom:10px;
       border-bottom:1px solid var(--line);
     }
 
     /* FORMACIÓN ACADÉMICA */
+
     #formacion ul{
-      list-style:none;
-      padding-left:0;
       margin:14px 0 0;
+      padding-left:0;
+      list-style:none;
     }
 
     #formacion li{
@@ -239,28 +318,39 @@
       font-size:1.02rem;
     }
 
-    #formacion li:last-child{margin-bottom:0}
-
-    #formacion .sub-posgrado{
-      list-style:none;
-      padding-left:0;
-      margin:10px 0 0;
+    #formacion li:last-child{
+      margin-bottom:0;
     }
 
-    #formacion .sub-posgrado li{margin-bottom:12px}
-    #formacion .sub-posgrado li:last-child{margin-bottom:0}
+    #formacion .sub-posgrado{
+      margin:10px 0 0;
+      padding-left:0;
+      list-style:none;
+    }
+
+    #formacion .sub-posgrado li{
+      margin-bottom:12px;
+    }
+
+    #formacion .sub-posgrado li:last-child{
+      margin-bottom:0;
+    }
 
     .cv-link{
       display:inline-block;
       margin-top:20px;
+      padding:13px 24px;
       color:var(--gold);
       font-weight:700;
+      font-size:1rem;
       text-decoration:none;
       border:1px solid var(--gold);
-      padding:13px 24px;
       border-radius:999px;
-      font-size:1rem;
-      transition:background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+      transition:
+        background .2s ease,
+        color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
     }
 
     .cv-link:hover{
@@ -271,41 +361,53 @@
     }
 
     /* FORMULARIO */
-    form input, form textarea{
+
+    form input,
+    form textarea{
       width:100%;
+      margin-bottom:15px;
+      padding:15px;
       background:#0a0a0a;
       color:var(--text);
-      padding:15px;
-      margin-bottom:15px;
       border:1px solid #1d1d1d;
       border-radius:10px;
       font-size:1rem;
-      transition:border-color .2s ease, box-shadow .2s ease;
+      transition:
+        border-color .2s ease,
+        box-shadow .2s ease;
     }
 
-    form input::placeholder, form textarea::placeholder{
+    form input::placeholder,
+    form textarea::placeholder{
       color:#7c7c7c;
     }
 
-    form input:focus, form textarea:focus{
+    form input:focus,
+    form textarea:focus{
       outline:none;
       border-color:var(--gold);
       box-shadow:0 0 0 3px rgba(212,175,55,.18);
     }
 
-    form textarea{line-height:1.7}
+    form textarea{
+      line-height:1.7;
+    }
 
     form button{
+      padding:13px 24px;
       background:transparent;
       color:var(--gold);
       border:1.5px solid var(--gold);
-      padding:13px 24px;
+      border-radius:999px;
       font-weight:700;
+      font-size:1rem;
       letter-spacing:.03em;
       cursor:pointer;
-      border-radius:999px;
-      font-size:1rem;
-      transition:background .2s ease, color .2s ease, transform .2s ease, box-shadow .2s ease;
+      transition:
+        background .2s ease,
+        color .2s ease,
+        transform .2s ease,
+        box-shadow .2s ease;
     }
 
     form button:hover{
@@ -316,9 +418,9 @@
     }
 
     footer{
+      padding:0;
       text-align:center;
       color:#9c9c9c;
-      padding:0;
       font-size:.95rem;
       border-top:none;
       background:var(--bg);
@@ -328,9 +430,15 @@
 
 <body>
   <header>
-    <h1><span class="name-text">Germán Moreno</span></h1>
+    <h1>
+      <span class="name-text">Germán Moreno</span>
+    </h1>
+
     <h2>ABOGADO</h2>
-    <p class="header-location">Formosa, Argentina</p>
+
+    <p class="header-location">
+      Formosa, Argentina
+    </p>
   </header>
 
   <nav>
@@ -376,7 +484,12 @@
       </li>
     </ul>
 
-    <a href="cv.pdf" target="_blank" class="cv-link" rel="noopener">
+    <a
+      href="cv.pdf"
+      target="_blank"
+      class="cv-link"
+      rel="noopener"
+    >
       📄 VER CV COMPLETO
     </a>
   </section>
@@ -384,7 +497,10 @@
   <section id="contacto" class="card">
     <h3>Contacto</h3>
 
-    <form id="contact-form" aria-label="Formulario de contacto">
+    <form
+      id="contact-form"
+      aria-label="Formulario de contacto"
+    >
       <input
         type="text"
         name="from_name"
@@ -406,7 +522,9 @@
         required
       ></textarea>
 
-      <button type="submit">Enviar</button>
+      <button type="submit">
+        Enviar
+      </button>
     </form>
 
     <p
