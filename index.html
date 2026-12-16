@@ -1,31 +1,27 @@
+Listo. La nueva denominación aparece exactamente como pediste. También quedó actualizado el archivo: index(3).html⁠￼
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Germán Moreno - Abogado</title>
-
   <meta
     name="description"
     content="Estudio jurídico de Germán Moreno. Derecho civil, penal, administrativo, laboral, familia, constitucional y electoral. Atención profesional y confiable."
   >
-
   <link
     href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap"
     rel="stylesheet"
   >
-
   <link
     href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@500;600;700&display=swap"
     rel="stylesheet"
   >
-
   <link
     href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,700&display=swap"
     rel="stylesheet"
   >
-
   <style>
     :root{
       --bg:#000;
@@ -37,16 +33,13 @@
       --radius:12px;
       --shadow:0 0 0 1px var(--line), 0 10px 28px rgba(0,0,0,.65);
     }
-
     *{
       box-sizing:border-box;
     }
-
     html,
     body{
       height:100%;
     }
-
     body{
       margin:0;
       font-family:
@@ -63,9 +56,7 @@
       scroll-behavior:smooth;
       font-size:17px;
     }
-
     /* PORTADA */
-
     header{
       position:relative;
       text-align:center;
@@ -80,7 +71,6 @@
         var(--bg);
       overflow:hidden;
     }
-
     header::after{
       content:"";
       position:absolute;
@@ -98,7 +88,6 @@
         );
       z-index:0;
     }
-
     header h1{
       position:relative;
       z-index:2;
@@ -115,7 +104,6 @@
       letter-spacing:-.015em;
       color:#e8cd92;
     }
-
     header .name-text{
       display:inline-block;
       max-width:100%;
@@ -124,7 +112,6 @@
       -webkit-text-stroke:.3px rgba(57,38,12,.7);
       text-shadow:0 2px 4px rgba(0,0,0,.65);
     }
-
     @supports ((-webkit-background-clip:text) or (background-clip:text)){
       header .name-text{
         background:linear-gradient(
@@ -141,7 +128,6 @@
         filter:drop-shadow(0 2px 2px rgba(0,0,0,.65));
       }
     }
-
     @media (forced-colors:active){
       header .name-text{
         background:none;
@@ -152,7 +138,6 @@
         filter:none;
       }
     }
-
     header h1::after{
       content:"";
       display:block;
@@ -166,7 +151,6 @@
       );
       border-radius:999px;
     }
-
     header h2{
       position:relative;
       z-index:2;
@@ -182,7 +166,6 @@
       font-size:clamp(1.1rem, 2.6vw, 1.35rem);
       color:var(--muted);
     }
-
     .header-location{
       position:relative;
       z-index:2;
@@ -192,15 +175,12 @@
       text-transform:uppercase;
       color:var(--muted);
     }
-
     @media (max-width:699px){
       header{
         padding:88px 20px 66px;
       }
     }
-
     /* NAVEGACIÓN */
-
     nav{
       position:sticky;
       top:0;
@@ -214,7 +194,6 @@
       background:rgba(0,0,0,.82);
       border-bottom:1px solid var(--line);
     }
-
     nav a{
       position:relative;
       justify-self:center;
@@ -227,7 +206,6 @@
       font-size:1.02rem;
       line-height:1.4;
     }
-
     nav a::after{
       content:"";
       position:absolute;
@@ -238,29 +216,22 @@
       background:var(--gold);
       transition:width .2s ease;
     }
-
     nav a:hover::after{
       width:100%;
     }
-
     /* SECCIONES */
-
     section{
       max-width:1040px;
       margin:72px auto;
       padding:0 20px;
     }
-
     /* MENOS ESPACIO ENTRE FORMACIÓN Y CONTACTO */
-
     #formacion{
       margin-bottom:30px;
     }
-
     #contacto{
       margin-top:30px;
     }
-
     .card{
       position:relative;
       padding:28px;
@@ -273,7 +244,6 @@
       border-radius:var(--radius);
       box-shadow:var(--shadow);
     }
-
     .card::before{
       content:"";
       position:absolute;
@@ -289,7 +259,6 @@
       );
       opacity:.85;
     }
-
     h3{
       margin:0 0 18px;
       padding-bottom:10px;
@@ -303,39 +272,31 @@
       color:var(--gold);
       border-bottom:1px solid var(--line);
     }
-
     /* FORMACIÓN ACADÉMICA */
-
     #formacion ul{
       margin:14px 0 0;
       padding-left:0;
       list-style:none;
     }
-
     #formacion li{
       margin-bottom:20px;
       line-height:1.8;
       font-size:1.02rem;
     }
-
     #formacion li:last-child{
       margin-bottom:0;
     }
-
     #formacion .sub-posgrado{
       margin:10px 0 0;
       padding-left:0;
       list-style:none;
     }
-
     #formacion .sub-posgrado li{
       margin-bottom:12px;
     }
-
     #formacion .sub-posgrado li:last-child{
       margin-bottom:0;
     }
-
     .cv-link{
       display:inline-block;
       margin-top:20px;
@@ -352,16 +313,13 @@
         transform .2s ease,
         box-shadow .2s ease;
     }
-
     .cv-link:hover{
       background:var(--gold);
       color:#000;
       transform:translateY(-1px);
       box-shadow:0 10px 24px rgba(212,175,55,.18);
     }
-
     /* FORMULARIO */
-
     form input,
     form textarea{
       width:100%;
@@ -376,23 +334,19 @@
         border-color .2s ease,
         box-shadow .2s ease;
     }
-
     form input::placeholder,
     form textarea::placeholder{
       color:#7c7c7c;
     }
-
     form input:focus,
     form textarea:focus{
       outline:none;
       border-color:var(--gold);
       box-shadow:0 0 0 3px rgba(212,175,55,.18);
     }
-
     form textarea{
       line-height:1.7;
     }
-
     form button{
       padding:13px 24px;
       background:transparent;
@@ -409,14 +363,12 @@
         transform .2s ease,
         box-shadow .2s ease;
     }
-
     form button:hover{
       background:var(--gold);
       color:#000;
       transform:translateY(-1px);
       box-shadow:0 10px 24px rgba(212,175,55,.18);
     }
-
     footer{
       padding:0;
       text-align:center;
@@ -427,64 +379,52 @@
     }
   </style>
 </head>
-
 <body>
   <header>
     <h1>
       <span class="name-text">Germán Moreno</span>
     </h1>
-
     <h2>ABOGADO</h2>
-
     <p class="header-location">
       Formosa, Argentina
     </p>
   </header>
-
   <nav>
     <a href="#formacion">Formación</a>
     <a href="#contacto">Contacto</a>
   </nav>
-
   <section id="formacion" class="card">
     <h3>Formación Académica</h3>
-
     <ul>
       <li>
         <strong>Título de Grado:</strong><br>
         • Egresado de la carrera de Abogacía en la Facultad de Derecho y Ciencias Políticas de la Universidad Cuenca del Plata.
       </li>
-
       <li>
         <strong>Estudios de Posgrado:</strong>
-
         <ul class="sub-posgrado">
           <li>
             • <strong>TÍTULO:</strong> Maestría en Justicia Constitucional y Derechos Humanos.<br>
             Institución: Universidad de Bolonia, Italia.
           </li>
-
           <li>
             • <strong>TÍTULO:</strong> Especialista en Comunicación Política.<br>
             Institución: Asociación Española de Escuela de Negocios. Granada, España.
           </li>
-
           <li>
             • <strong>TÍTULO:</strong> Cursos de Especialización en Derecho: Crimen Organizado, Corrupción y Terrorismo.<br>
             Institución: Universidad de Salamanca, España.
           </li>
         </ul>
       </li>
-
       <li>
         <strong>Formación Continua</strong><br>
         • DIPLOMADO “Prácticas de Litigación en el Sistema Acusatorio Adversarial” — UNCAUS.<br>
         • DIPLOMADO “Actualización en el Sistema de Protección Integral de los Derechos de Niñas, Niños y Adolescentes” — UNNE.<br>
         • DIPLOMADO “Práctica Profesional y Judicial” — UNNE.<br>
-        • DIPLOMADO “Especialización en Ministerio Público”.
+        • DIPLOMADO “Especialización en Ministerio Público” - Procuración General Buenos Aires.
       </li>
     </ul>
-
     <a
       href="cv.pdf"
       target="_blank"
@@ -494,10 +434,8 @@
       📄 VER CV COMPLETO
     </a>
   </section>
-
   <section id="contacto" class="card">
     <h3>Contacto</h3>
-
     <form
       id="contact-form"
       aria-label="Formulario de contacto"
@@ -508,26 +446,22 @@
         placeholder="Tu nombre"
         required
       >
-
       <input
         type="email"
         name="reply_to"
         placeholder="Tu correo electrónico"
         required
       >
-
       <textarea
         name="message"
         rows="5"
         placeholder="Tu mensaje"
         required
       ></textarea>
-
       <button type="submit">
         Enviar
       </button>
     </form>
-
     <p
       id="form-status"
       role="status"
@@ -535,22 +469,15 @@
       style="margin-top:10px;color:var(--muted);"
     ></p>
   </section>
-
   <footer></footer>
-
   <script src="https://cdn.jsdelivr.net/npm/emailjs-com@2.6.4/dist/email.min.js"></script>
-
   <script>
     emailjs.init("l6w4TwHPPnmV4du7-");
-
     const form = document.getElementById("contact-form");
     const statusEl = document.getElementById("form-status");
-
     form.addEventListener("submit", function(event) {
       event.preventDefault();
-
       statusEl.textContent = "Enviando…";
-
       emailjs
         .sendForm(
           "service_fn9wak8",
@@ -561,14 +488,11 @@
           function() {
             statusEl.textContent =
               "✅ Mensaje enviado con éxito. Nos contactaremos pronto.";
-
             form.reset();
           },
-
           function(error) {
             statusEl.textContent =
               "❌ Error al enviar. Contacto directo: Estudiogermanmoreno@gmail.com.";
-
             console.error("Error:", error);
           }
         );
